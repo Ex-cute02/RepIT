@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RepIT</string>
+    <string name="accessibility_service_description">RepIT monitors when Instagram is opened to enforce your push-up time restrictions. This helps you stay accountable to your fitness goals.</string>
+    <string name="notification_channel_name">Instagram Timer</string>
+    <string name="notification_channel_description">Shows remaining Instagram time</string>
+</resources>

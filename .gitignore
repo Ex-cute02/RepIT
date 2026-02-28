@@ -1,0 +1,9 @@
+# Project exclude paths
+/.gradle/
+/app/build/
+/build/
+/.idea/
+local.properties
+build_output.txt
+*.iml
+.DS_Store
